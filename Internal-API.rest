@@ -1,6 +1,3 @@
-Internal API
-============
-
 If you want to implement new functionality by implementing new estimators or wrapping existing sklearn estimators this page will guide you through the necessary steps.
 
 Wrapping an existing estimator
