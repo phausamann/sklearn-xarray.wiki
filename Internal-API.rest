@@ -75,7 +75,9 @@ Now let's say the ``AwesomeEstimator`` also has a ``do_stuff`` method that does 
 Implementing new estimators
 ---------------------------
 
-If you want to implement new estimators, you can obviously just implement a standard sklearn-compatible estimator and wrap it with the steps described above. But you'll probably want to implement some functionality that makes use of xarray's coordinates or other features. In that case, you should implement a ``fit`` method that determines the type of the training data:
+If you want to implement new estimators, you can obviously just implement a standard sklearn-compatible estimator and wrap it with the steps described above. But you'll probably want to implement some functionality that makes use of xarray's coordinates or other features. In that case you'll probably have to implement the estimator from scratch. 
+
+First of all, your estimator should implement a ``fit`` method that determines the type of the training data:
 
 .. code:: python    
 
