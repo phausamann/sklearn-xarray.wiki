@@ -106,4 +106,6 @@ All other methods that work on fitted estimators should call ``check_fitted`` fi
     
     check_is_fitted(self, ['type_'])
 
+You should probably implement the functionality for DataArrays in a seperate method. For Datasets you can then just call that method for each of the ``data_vars`` and join them together afterwards.
+
 Take a look at the estimators in the `preprocessing module <https://github.com/phausamann/sklearn-xarray/blob/master/sklearn_xarray/preprocessing.py>`_ for a couple of examples.
