@@ -1,0 +1,10 @@
+Welcome to the sklearn-xarray wiki!
+===================================
+`Homepage <https://phausamann.github.io/sklearn-xarray/>`_
+
+Developer documentation
+-----------------------
+
+[[Contribution Guide]]
+
+[[Internal API]]
